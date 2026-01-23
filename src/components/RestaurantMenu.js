@@ -1,5 +1,5 @@
 import useRestaurantMenu from "../../utils/useRestaurantMenu";
-import { useParams } from "react-router";
+import { useParams } from "react-router-dom";
 import RestaurantCategory from "../RestaurantCategory";
 import { useState } from "react";
 
@@ -8,6 +8,8 @@ const RestaurantMenu = () => {
   const resInfo = useRestaurantMenu(resId);
 
   const [showIndex, setShowIndex] = useState(null);
+
+
 
   if (!resInfo) return <h2>Loading...</h2>;
 
@@ -25,7 +27,7 @@ const RestaurantMenu = () => {
           key={category.title}
           data={category}
           showItems={index === showIndex && true}
-          onClick = {() => setShowIndex(index === showIndex ? null : index)}
+          onClick={() => setShowIndex(index === showIndex ? null : index)}
         />
       ))}
     </div>

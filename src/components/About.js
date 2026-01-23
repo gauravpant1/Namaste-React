@@ -35,7 +35,6 @@ class About extends React.Component{
         return(
             <div>
              <h1>About Us</h1>
-             <h3>This is Namaste React.</h3>
              <UserClass name = {"Pokhara Foods C"}/>
              <UserContext.Consumer>
                 {({loggedInUser}) => <h2 className="font-bold">user: {loggedInUser}</h2> }

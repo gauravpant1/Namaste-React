@@ -21,7 +21,7 @@ const Body = () => {
     const data = await fetch(API);
     const json = await data.json();
 
-    // ✅ CORRECT way for this Swiggy API
+   
     const restaurants =
       json?.data?.cards
         ?.find(
@@ -60,7 +60,7 @@ const Body = () => {
             onChange={(e) => setSearchText(e.target.value)}
           />
           <button
-            className="w-20 py-0.5 m-1 bg-black text-white rounded-full"
+            className="w-20 py-0.5 m-1 bg-black text-white rounded-full cursor-pointer"
             onClick={() => {
               const filteredRes = listOfRes.filter((res) =>
                 res.info.name
@@ -75,7 +75,7 @@ const Body = () => {
         </div>
 
         <button
-          className="px-2 py-1 m-2 border rounded-full bg-green-100"
+          className="px-2 py-1 m-2 border rounded-full bg-green-100 cursor-pointer"
           onClick={() => {
             const topRated = listOfRes.filter(
               (res) => res.info.avgRating > 4.3
@@ -88,7 +88,7 @@ const Body = () => {
 
         <label>Username:</label>
         <input
-          className="mx-2 px-2 py-1 border border-black"
+          className="mx-2 px-2 py-1 border border-black rounded-full"
           value={loggedInUser}
           placeholder="Type your username"
           onChange={(e) => setUserName(e.target.value)}

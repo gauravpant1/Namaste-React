@@ -1,22 +1,17 @@
-import { useEffect, useState } from "react"
-import { MENU_API } from "./constants";
-
+import { useEffect, useState } from "react";
+import mockData from "../src/data/mockData.json";
 
 const useRestaurantMenu = (resId) => {
+  const [resInfo, setResInfo] = useState(null);
 
-    const [resInfo, setResInfo] = useState(null);
+  useEffect(() => {
+    const restaurant = mockData.restaurants.find(
+      (r) => r.id === parseInt(resId)
+    );
+    setResInfo(restaurant || null);
+  }, [resId]);
 
-    useEffect(()=>{
-        fetchMenu();
-    }, [])
-
-    const fetchMenu = async() => {
-        const data = await fetch(MENU_API + resId);
-        const json = await data.json();
-        setResInfo(json);
-
-    }
-    return resInfo;
-}
+  return resInfo;
+};
 
 export default useRestaurantMenu;

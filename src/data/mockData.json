@@ -1,0 +1,658 @@
+{
+  "restaurants": [
+    {
+      "id": 10576,
+      "name": "Pizza Hut",
+      "image": "food image",
+      "cuisine": ["Pizzas"],
+      "rating": 4.2,
+      "costForTwo": 350,
+      "deliveryTime": 23,
+      "menu": [
+        {
+          "title": "Recommended",
+          "items": [
+            { "id": 101, "name": "Margherita Pizza", "price": 249 },
+            { "id": 102, "name": "Farmhouse Pizza", "price": 349 }
+          ]
+        },
+        {
+          "title": "New",
+          "items": [
+            { "id": 103, "name": "Cheese Burst Pizza", "price": 399 }
+          ]
+        },
+        {
+          "title": "Combos",
+          "items": [
+            { "id": 104, "name": "Pizza + Coke Combo", "price": 299 }
+          ]
+        }
+      ]
+    },
+    {
+      "id": 1087169,
+      "name": "Mealy - Your Everyday Meal",
+      "image": "food image",
+      "cuisine": ["North Indian", "Street Food", "Beverages"],
+      "rating": 3.7,
+      "costForTwo": 200,
+      "deliveryTime": 21,
+      "menu": [
+        {
+          "title": "Recommended",
+          "items": [
+            { "id": 201, "name": "Paneer Butter Masala", "price": 180 }
+          ]
+        },
+        {
+          "title": "New",
+          "items": [
+            { "id": 202, "name": "Veg Thali", "price": 150 }
+          ]
+        },
+        {
+          "title": "Beverages",
+          "items": [
+            { "id": 203, "name": "Masala Chaas", "price": 40 }
+          ]
+        }
+      ]
+    },
+    {
+      "id": 596949,
+      "name": "Olio - The Wood Fired Pizzeria",
+      "image": "food image",
+      "cuisine": ["Pizzas", "Pastas", "Italian", "Desserts"],
+      "rating": 4.3,
+      "costForTwo": 300,
+      "deliveryTime": 42,
+      "menu": [
+        {
+          "title": "Recommended",
+          "items": [
+            { "id": 301, "name": "Wood Fired Pepperoni Pizza", "price": 399 }
+          ]
+        },
+        {
+          "title": "New",
+          "items": [
+            { "id": 302, "name": "Truffle Mushroom Pizza", "price": 449 }
+          ]
+        },
+        {
+          "title": "Desserts",
+          "items": [
+            { "id": 303, "name": "Tiramisu", "price": 199 }
+          ]
+        }
+      ]
+    },
+    {
+      "id": 583801,
+      "name": "Prasuma Momo Kitchen",
+      "image": "food image",
+      "cuisine": ["Momos", "Chinese", "Asian"],
+      "rating": 4.5,
+      "costForTwo": 400,
+      "deliveryTime": 37,
+      "menu": [
+        {
+          "title": "Recommended",
+          "items": [
+            { "id": 401, "name": "Chicken Steam Momos", "price": 249 }
+          ]
+        },
+        {
+          "title": "New",
+          "items": [
+            { "id": 402, "name": "Korean Fried Momos", "price": 299 }
+          ]
+        },
+        {
+          "title": "Combos",
+          "items": [
+            { "id": 403, "name": "Momo Platter", "price": 399 }
+          ]
+        }
+      ]
+    },
+    {
+      "id": 718430,
+      "name": "The Pizza Bakery - Wood Fired Sourdough",
+      "image": "food image",
+      "cuisine": ["Pizzas", "Italian", "Desserts"],
+      "rating": 4.5,
+      "costForTwo": 700,
+      "deliveryTime": 23,
+      "menu": [
+        {
+          "title": "Recommended",
+          "items": [
+            { "id": 501, "name": "Sourdough Margherita", "price": 499 }
+          ]
+        },
+        {
+          "title": "New",
+          "items": [
+            { "id": 502, "name": "Burrata Pizza", "price": 599 }
+          ]
+        },
+        {
+          "title": "Desserts",
+          "items": [
+            { "id": 503, "name": "Chocolate Tart", "price": 249 }
+          ]
+        }
+      ]
+    },
+    {
+      "id": 413824,
+      "name": "Al Taza",
+      "image": "food image",
+      "cuisine": ["Arabian", "Lebanese", "Fast Food"],
+      "rating": 4.4,
+      "costForTwo": 300,
+      "deliveryTime": 22,
+      "menu": [
+        {
+          "title": "Recommended",
+          "items": [
+            { "id": 601, "name": "Al Taza Special Shawarma", "price": 199 }
+          ]
+        },
+        {
+          "title": "New",
+          "items": [
+            { "id": 602, "name": "Loaded Shawarma Fries", "price": 179 }
+          ]
+        },
+        {
+          "title": "Combos",
+          "items": [
+            { "id": 603, "name": "Shawarma Combo Meal", "price": 299 }
+          ]
+        }
+      ]
+    },
+    {
+      "id": 167674,
+      "name": "Easybites By Empire",
+      "image": "food image",
+      "cuisine": ["Burgers", "Fast Food", "Rolls & Wraps"],
+      "rating": 4.3,
+      "costForTwo": 200,
+      "deliveryTime": 25,
+      "menu": [
+        {
+          "title": "Recommended",
+          "items": [
+            { "id": 701, "name": "Empire Chicken Burger", "price": 199 }
+          ]
+        },
+        {
+          "title": "New",
+          "items": [
+            { "id": 702, "name": "Cheese Loaded Fries", "price": 149 }
+          ]
+        },
+        {
+          "title": "Wraps",
+          "items": [
+            { "id": 703, "name": "Chicken Roll", "price": 129 }
+          ]
+        }
+      ]
+    },
+    {
+      "id": 769775,
+      "name": "Nahdi Mandi Restaurant",
+      "image": "food image",
+      "cuisine": ["Biryani", "Arabian"],
+      "rating": 4.3,
+      "costForTwo": 450,
+      "deliveryTime": 32,
+      "menu": [
+        {
+          "title": "Recommended",
+          "items": [
+            { "id": 801, "name": "Chicken Mandi", "price": 399 }
+          ]
+        },
+        {
+          "title": "New",
+          "items": [
+            { "id": 802, "name": "Mutton Mandi", "price": 499 }
+          ]
+        },
+        {
+          "title": "Family Packs",
+          "items": [
+            { "id": 803, "name": "Family Mandi Combo", "price": 899 }
+          ]
+        }
+      ]
+    },
+    {
+      "id": 23678,
+      "name": "McDonald's",
+      "image": "food image",
+      "cuisine": ["Burgers", "Beverages", "Cafe", "Desserts"],
+      "rating": 4.4,
+      "costForTwo": 400,
+      "deliveryTime": 18,
+      "menu": [
+        {
+          "title": "Recommended",
+          "items": [
+            { "id": 901, "name": "Big Mac", "price": 249 },
+            { "id": 902, "name": "McChicken", "price": 199 }
+          ]
+        },
+        {
+          "title": "Beverages",
+          "items": [
+            { "id": 903, "name": "Coke", "price": 59 },
+            { "id": 904, "name": "McFlurry", "price": 129 }
+          ]
+        }
+      ]
+    },
+    {
+      "id": 711368,
+      "name": "Salad Days",
+      "image": "food image",
+      "cuisine": ["Salads"],
+      "rating": 4.5,
+      "costForTwo": 500,
+      "deliveryTime": 31,
+      "menu": [
+        {
+          "title": "Recommended",
+          "items": [
+            { "id": 1001, "name": "Caesar Salad", "price": 299 },
+            { "id": 1002, "name": "Greek Salad", "price": 319 }
+          ]
+        },
+        {
+          "title": "Healthy Bowls",
+          "items": [
+            { "id": 1003, "name": "Quinoa Bowl", "price": 349 }
+          ]
+        }
+      ]
+    },
+    {
+      "id": 588791,
+      "name": "Goila Butter Chicken",
+      "image": "food image",
+      "cuisine": ["North Indian", "Biryani", "Kebabs", "Desserts"],
+      "rating": 4.1,
+      "costForTwo": 600,
+      "deliveryTime": 20,
+      "menu": [
+        {
+          "title": "Recommended",
+          "items": [
+            { "id": 1101, "name": "Butter Chicken", "price": 399 },
+            { "id": 1102, "name": "Dal Makhani", "price": 249 }
+          ]
+        },
+        {
+          "title": "Biryani",
+          "items": [
+            { "id": 1103, "name": "Chicken Biryani", "price": 349 }
+          ]
+        }
+      ]
+    },
+    {
+      "id": 586682,
+      "name": "Dum Safar Biryani",
+      "image": "food image",
+      "cuisine": ["Biryani", "Kebabs", "North Indian", "Barbecue"],
+      "rating": 3.9,
+      "costForTwo": 500,
+      "deliveryTime": 28,
+      "menu": [
+        {
+          "title": "Recommended",
+          "items": [
+            { "id": 1201, "name": "Chicken Dum Biryani", "price": 329 },
+            { "id": 1202, "name": "Mutton Dum Biryani", "price": 399 }
+          ]
+        },
+        {
+          "title": "Kebabs",
+          "items": [
+            { "id": 1203, "name": "Seekh Kebab", "price": 249 }
+          ]
+        }
+      ]
+    },
+    {
+      "id": 780130,
+      "name": "WeFit - Protein Bowls, Salads & Sandwiches",
+      "image": "food image",
+      "cuisine": ["Healthy Food", "Salads", "Keto", "Snacks"],
+      "rating": 4.7,
+      "costForTwo": 250,
+      "deliveryTime": 25,
+      "menu": [
+        {
+          "title": "Recommended",
+          "items": [
+            { "id": 1301, "name": "Protein Bowl", "price": 299 },
+            { "id": 1302, "name": "Keto Salad", "price": 249 }
+          ]
+        },
+        {
+          "title": "Snacks",
+          "items": [
+            { "id": 1303, "name": "Grilled Chicken Wrap", "price": 199 }
+          ]
+        }
+      ]
+    },
+    {
+      "id": 780133,
+      "name": "LeanCrust Pizza- ThinCrust Experts",
+      "image": "food image",
+      "cuisine": ["Pizzas", "Italian", "Desserts"],
+      "rating": 4.5,
+      "costForTwo": 300,
+      "deliveryTime": 25,
+      "menu": [
+        {
+          "title": "Recommended",
+          "items": [
+            { "id": 1401, "name": "Thin Crust Margherita", "price": 249 },
+            { "id": 1402, "name": "Thin Crust Pepperoni", "price": 299 }
+          ]
+        },
+        {
+          "title": "Desserts",
+          "items": [
+            { "id": 1403, "name": "Chocolate Brownie", "price": 149 }
+          ]
+        }
+      ]
+    },
+    {
+      "id": 506324,
+      "name": "Louis Burger",
+      "image": "food image",
+      "cuisine": ["Burgers", "American", "Fast Food"],
+      "rating": 4.1,
+      "costForTwo": 600,
+      "deliveryTime": 26,
+      "menu": [
+        {
+          "title": "Recommended",
+          "items": [
+            { "id": 1501, "name": "Louis Signature Burger", "price": 349 },
+            { "id": 1502, "name": "Cheese Burger", "price": 299 }
+          ]
+        },
+        {
+          "title": "Sides",
+          "items": [
+            { "id": 1503, "name": "Fries", "price": 129 }
+          ]
+        }
+      ]
+    },
+    {
+      "id": 717421,
+      "name": "Paris Panini - Gourmet Sandwiches & Wraps",
+      "image": "food image",
+      "cuisine": ["sandwich", "wrap", "Fast Food", "Pastas", "Italian", "Salads", "Healthy Food", "Desserts", "Continental"],
+      "rating": 4.6,
+      "costForTwo": 500,
+      "deliveryTime": 25,
+      "menu": [
+        {
+          "title": "Recommended",
+          "items": [
+            { "id": 1601, "name": "Chicken Panini", "price": 299 },
+            { "id": 1602, "name": "Veg Wrap", "price": 249 }
+          ]
+        },
+        {
+          "title": "Desserts",
+          "items": [
+            { "id": 1603, "name": "Tiramisu", "price": 199 }
+          ]
+        }
+      ]
+    },
+    {
+      "id": 671928,
+      "name": "KFC",
+      "image": "food image",
+      "cuisine": ["Burgers", "Fast Food", "Rolls & Wraps"],
+      "rating": 4.2,
+      "costForTwo": 400,
+      "deliveryTime": 20,
+      "menu": [
+        {
+          "title": "Recommended",
+          "items": [
+            { "id": 1701, "name": "Zinger Burger", "price": 249 },
+            { "id": 1702, "name": "Bucket Meal", "price": 599 }
+          ]
+        },
+        {
+          "title": "Wraps",
+          "items": [
+            { "id": 1703, "name": "Chicken Wrap", "price": 179 }
+          ]
+        }
+      ]
+    },
+    {
+      "id": 534235,
+      "name": "Cheesecake & Co.",
+      "image": "food image",
+      "cuisine": ["Bakery"],
+      "rating": 4.6,
+      "costForTwo": 250,
+      "deliveryTime": 22,
+      "menu": [
+        {
+          "title": "Recommended",
+          "items": [
+            { "id": 1801, "name": "Classic Cheesecake", "price": 299 },
+            { "id": 1802, "name": "Blueberry Cheesecake", "price": 349 }
+          ]
+        },
+        {
+          "title": "Bakery",
+          "items": [
+            { "id": 1803, "name": "Chocolate Muffin", "price": 99 }
+          ]
+        }
+      ]
+    },
+    {
+      "id": 656392,
+      "name": "Subway",
+      "image": "food image",
+      "cuisine": ["sandwich", "Salads", "wrap", "Healthy Food"],
+      "rating": 4.4,
+      "costForTwo": 350,
+      "deliveryTime": 17,
+      "menu": [
+        {
+          "title": "Recommended",
+          "items": [
+            { "id": 1901, "name": "Chicken Subway", "price": 249 },
+            { "id": 1902, "name": "Veggie Delight", "price": 199 }
+          ]
+        },
+        {
+          "title": "Salads",
+          "items": [
+            { "id": 1903, "name": "Grilled Chicken Salad", "price": 299 }
+          ]
+        }
+      ]
+    },
+    {
+      "id": 5934,
+      "name": "Burger King",
+      "image": "food image",
+      "cuisine": ["Burgers", "American"],
+      "rating": 4.1,
+      "costForTwo": 350,
+      "deliveryTime": 23,
+      "menu": [
+        {
+          "title": "Recommended",
+          "items": [
+            { "id": 2001, "name": "Whopper", "price": 249 },
+            { "id": 2002, "name": "Chicken Fries", "price": 149 }
+          ]
+        }
+      ]
+    },
+    {
+      "id": 894198,
+      "name": "KARIM'S- Original from Jama Masjid Delhi - 6",
+      "image": "food image",
+      "cuisine": ["Mughlai", "Kebabs", "Indian", "North Indian", "Biryani", "Tandoor", "Punjabi", "Lucknowi", "Grill"],
+      "rating": 4.1,
+      "costForTwo": 900,
+      "deliveryTime": 27,
+      "menu": [
+        {
+          "title": "Recommended",
+          "items": [
+            { "id": 2101, "name": "Mutton Korma", "price": 499 },
+            { "id": 2102, "name": "Chicken Biryani", "price": 399 }
+          ]
+        },
+        {
+          "title": "Kebabs",
+          "items": [
+            { "id": 2103, "name": "Seekh Kebab", "price": 299 }
+          ]
+        }
+      ]
+    },
+    {
+      "id": 158855,
+      "name": "Candice's Gourmet Sandwiches & Wraps",
+      "image": "food image",
+      "cuisine": ["Salads", "sandwich", "Snacks"],
+      "rating": 4.6,
+      "costForTwo": 600,
+      "deliveryTime": 24,
+      "menu": [
+        {
+          "title": "Recommended",
+          "items": [
+            { "id": 2201, "name": "Gourmet Club Sandwich", "price": 349 },
+            { "id": 2202, "name": "Grilled Veg Sandwich", "price": 299 }
+          ]
+        },
+        {
+          "title": "Snacks",
+          "items": [
+            { "id": 2203, "name": "Loaded Fries", "price": 199 }
+          ]
+        }
+      ]
+    },
+    {
+      "id": 426776,
+      "name": "Theobroma",
+      "image": "food image",
+      "cuisine": ["Desserts", "Bakery", "Beverages"],
+      "rating": 4.6,
+      "costForTwo": 400,
+      "deliveryTime": 14,
+      "menu": [
+        {
+          "title": "Recommended",
+          "items": [
+            { "id": 2301, "name": "Brownie", "price": 199 },
+            { "id": 2302, "name": "Red Velvet Cake", "price": 299 }
+          ]
+        },
+        {
+          "title": "Beverages",
+          "items": [
+            { "id": 2303, "name": "Cold Coffee", "price": 149 }
+          ]
+        }
+      ]
+    },
+    {
+      "id": 59627,
+      "name": "La Pino'z Pizza",
+      "image": "food image",
+      "cuisine": ["Pizzas", "Pastas", "Italian", "Desserts", "Beverages"],
+      "rating": 4.3,
+      "costForTwo": 251,
+      "deliveryTime": 24,
+      "menu": [
+        {
+          "title": "Recommended",
+          "items": [
+            { "id": 2401, "name": "Pepperoni Pizza", "price": 299 },
+            { "id": 2402, "name": "Veggie Pizza", "price": 249 }
+          ]
+        },
+        {
+          "title": "Pastas",
+          "items": [
+            { "id": 2403, "name": "Alfredo Pasta", "price": 199 }
+          ]
+        }
+      ]
+    },
+    {
+      "id": 621512,
+      "name": "The Belgian Waffle Co.",
+      "image": "food image",
+      "cuisine": ["Waffle", "Desserts", "Ice Cream", "Beverages"],
+      "rating": 4.6,
+      "costForTwo": 200,
+      "deliveryTime": 25,
+      "menu": [
+        {
+          "title": "Recommended",
+          "items": [
+            { "id": 2501, "name": "Belgian Waffle", "price": 149 },
+            { "id": 2502, "name": "Waffle with Ice Cream", "price": 199 }
+          ]
+        }
+      ]
+    },
+    {
+      "id": 596862,
+      "name": "Moplah's",
+      "image": "food image",
+      "cuisine": ["Kerala", "Biryani", "Seafood", "Beverages", "Ice Cream", "Desserts"],
+      "rating": 4.6,
+      "costForTwo": 800,
+      "deliveryTime": 28,
+      "menu": [
+        {
+          "title": "Recommended",
+          "items": [
+            { "id": 2601, "name": "Kerala Fish Curry", "price": 399 },
+            { "id": 2602, "name": "Moplah Biryani", "price": 349 }
+          ]
+        },
+        {
+          "title": "Desserts",
+          "items": [
+            { "id": 2603, "name": "Ice Cream", "price": 99 }
+          ]
+        }
+      ]
+    }
+  ]
+}
